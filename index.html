@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HighSkies – Window Cleaning & Exterior Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">High<span>Skies</span></div>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#quote" class="nav-cta">Get a Quote</a></li>
+      </ul>
+      <a href="tel:7078286218" class="nav-phone">707-828-6218</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#plans">Plans</a>
+      <a href="#areas">Areas</a>
+      <a href="#quote">Get a Quote</a>
+      <a href="tel:7078286218">707-828-6218</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="sky-bg">
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+      <div class="cloud cloud-4"></div>
+      <div class="cloud cloud-5"></div>
+      <div class="cloud cloud-6"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Serving Sonoma · Napa · Marin</p>
+      <h1>Crystal Clear.<br />Every Single Time.</h1>
+      <p class="hero-sub">Professional window cleaning, pressure washing, soft washing &amp; gutter cleaning — bringing the shine back to homes &amp; businesses across the North Bay.</p>
+      <div class="hero-btns">
+        <a href="#quote" class="btn-primary">Get a Free Quote</a>
+        <a href="tel:7078286218" class="btn-outline">Call 707-828-6218</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <p class="section-label">What We Do</p>
+      <h2>Our Services</h2>
+      <p class="section-sub">From sparkling windows to spotless driveways — we handle every inch of your exterior.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="48" height="48" rx="4" stroke="#2BB6E8" stroke-width="3"/>
+              <line x1="8" y1="28" x2="56" y2="28" stroke="#2BB6E8" stroke-width="3"/>
+              <line x1="32" y1="8" x2="32" y2="56" stroke="#2BB6E8" stroke-width="3"/>
+              <path d="M14 18 Q20 14 26 18 Q32 22 38 18 Q44 14 50 18" stroke="white" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3>Window Cleaning</h3>
+          <p>Interior &amp; exterior window cleaning using professional-grade tools. Streak-free results guaranteed on every pane.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 10 L20 40 Q20 50 30 50 L34 50 Q44 50 44 40 L44 32" stroke="#2BB6E8" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M44 20 L56 20 L56 12 L44 12 Z" stroke="#2BB6E8" stroke-width="3" fill="none"/>
+              <path d="M44 16 L44 24 Q44 30 38 34" stroke="#2BB6E8" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <circle cx="38" cy="36" r="3" fill="#2BB6E8"/>
+            </svg>
+          </div>
+          <h3>Pressure Washing</h3>
+          <p>High-powered cleaning for driveways, patios, fences, and siding. Blast away years of grime, mold, and staining.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 44 Q20 20 32 32 Q44 44 54 20" stroke="#2BB6E8" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M18 50 Q28 28 40 38" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+              <circle cx="32" cy="16" r="4" fill="#2BB6E8"/>
+            </svg>
+          </div>
+          <h3>Soft Washing</h3>
+          <p>Low-pressure chemical treatment for roofs, painted surfaces, and delicate areas. Safe, effective, and long-lasting.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 24 Q8 18 14 18 L50 18 Q56 18 56 24 L56 30 Q56 34 52 34 L12 34 Q8 34 8 30 Z" stroke="#2BB6E8" stroke-width="3" fill="none"/>
+              <path d="M20 34 L16 50" stroke="#2BB6E8" stroke-width="3" stroke-linecap="round"/>
+              <path d="M44 34 L48 50" stroke="#2BB6E8" stroke-width="3" stroke-linecap="round"/>
+              <path d="M24 26 Q28 22 32 26 Q36 30 40 26" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Gutter Cleaning</h3>
+          <p>Full gutter clearing, flush, and inspection. Keep water flowing freely and protect your home from costly water damage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-text">
+          <p class="section-label">Why HighSkies</p>
+          <h2>We're Going to Make It Look Better Than You've Ever Seen It.</h2>
+          <p>Based right here in the North Bay, we know these homes and businesses. We show up on time, do the job right, and leave your property looking spotless — every single visit.</p>
+          <ul class="why-list">
+            <li><span class="check">✓</span> Licensed &amp; Insured</li>
+            <li><span class="check">✓</span> Satisfaction Guaranteed</li>
+            <li><span class="check">✓</span> Locally Owned &amp; Operated</li>
+            <li><span class="check">✓</span> Flexible Scheduling</li>
+            <li><span class="check">✓</span> Free Quotes — No Obligation</li>
+          </ul>
+          <a href="#quote" class="btn-primary">Book Now</a>
+        </div>
+        <div class="why-visual">
+          <div class="why-card-stack">
+            <div class="stat-card">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Counties Served</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">4</span>
+              <span class="stat-label">Core Services</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Satisfaction Rate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section id="plans">
+    <div class="container">
+      <p class="section-label">Save More, Clean More</p>
+      <h2>Service Plans</h2>
+      <p class="section-sub">Sign up for a recurring plan and save on every visit. More frequent service means a cleaner home year-round.</p>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <div class="plan-badge">Most Popular</div>
+          <h3>Quarterly</h3>
+          <p class="plan-freq">4 cleans per year</p>
+          <div class="plan-savings">
+            <span class="savings-amount">$100</span>
+            <span class="savings-label">off each clean</span>
+          </div>
+          <p class="plan-desc">Our most popular plan. Keep your property looking its absolute best with a clean every 3 months.</p>
+          <a href="#quote" class="btn-primary plan-btn">Get Started</a>
+        </div>
+        <div class="plan-card">
+          <h3>Tri-Annual</h3>
+          <p class="plan-freq">3 cleans per year</p>
+          <div class="plan-savings">
+            <span class="savings-amount">$75</span>
+            <span class="savings-label">off each clean</span>
+          </div>
+          <p class="plan-desc">A great balance of savings and maintenance. Perfect for homes that need regular upkeep.</p>
+          <a href="#quote" class="btn-primary plan-btn">Get Started</a>
+        </div>
+        <div class="plan-card">
+          <h3>Bi-Annual</h3>
+          <p class="plan-freq">2 cleans per year</p>
+          <div class="plan-savings">
+            <span class="savings-amount">$50</span>
+            <span class="savings-label">off each clean</span>
+          </div>
+          <p class="plan-desc">Twice-a-year service to keep things fresh. Ideal for seasonal cleanups — spring and fall.</p>
+          <a href="#quote" class="btn-primary plan-btn">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section id="areas">
+    <div class="container">
+      <p class="section-label">Where We Work</p>
+      <h2>We Serve the Entire North Bay</h2>
+      <p class="section-sub">Wherever you are in Sonoma, Napa, or Marin County — we come to you.</p>
+      <div class="areas-grid">
+        <div class="area-card">
+          <h3>Sonoma County</h3>
+          <ul>
+            <li>Santa Rosa</li>
+            <li>Petaluma</li>
+            <li>Rohnert Park</li>
+            <li>Sebastopol</li>
+            <li>Windsor</li>
+            <li>Healdsburg</li>
+            <li>Cotati</li>
+            <li>Sonoma</li>
+          </ul>
+        </div>
+        <div class="area-card">
+          <h3>Napa County</h3>
+          <ul>
+            <li>Napa</li>
+            <li>St. Helena</li>
+            <li>Calistoga</li>
+            <li>American Canyon</li>
+            <li>Yountville</li>
+            <li>Oakville</li>
+            <li>Rutherford</li>
+            <li>Pope Valley</li>
+          </ul>
+        </div>
+        <div class="area-card">
+          <h3>Marin County</h3>
+          <ul>
+            <li>San Rafael</li>
+            <li>Novato</li>
+            <li>Mill Valley</li>
+            <li>Tiburon</li>
+            <li>Sausalito</li>
+            <li>Fairfax</li>
+            <li>San Anselmo</li>
+            <li>Corte Madera</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE SECTION -->
+  <section id="quote">
+    <div class="container">
+      <p class="section-label">No Obligation</p>
+      <h2>Get Your Free Quote</h2>
+      <p class="section-sub">Tell us about your property and we'll get back to you with a custom quote — usually same day.</p>
+      <div class="quote-wrapper">
+        <div class="quote-form-container">
+          <form id="quoteForm" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="john@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="707-555-0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="address">Property Address</label>
+              <input type="text" id="address" name="address" placeholder="123 Main St, Santa Rosa, CA" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="window-cleaning">Window Cleaning</option>
+                <option value="pressure-washing">Pressure Washing</option>
+                <option value="soft-washing">Soft Washing</option>
+                <option value="gutter-cleaning">Gutter Cleaning</option>
+                <option value="multiple">Multiple Services</option>
+              </select>
+            </div>
+
+            <!-- WINDOW SLIDER -->
+            <div class="form-group window-slider-group">
+              <label for="windowCount">
+                Number of Windows: <span id="windowDisplay" class="window-count-display">10</span>
+              </label>
+              <div class="slider-track-container">
+                <input type="range" id="windowCount" name="windowCount" min="1" max="60" value="10" class="window-slider" oninput="updateWindowSlider(this.value)" />
+                <div class="slider-labels">
+                  <span>1</span>
+                  <span>15</span>
+                  <span>30</span>
+                  <span>45</span>
+                  <span>60+</span>
+                </div>
+              </div>
+              <div class="window-estimate-band">
+                <div class="estimate-bar" id="estimateBar">
+                  <span id="estimateText">Estimated range: $150 – $200</span>
+                </div>
+              </div>
+              <p class="slider-note">* Estimate is for window cleaning only. Final pricing depends on window size, access, and condition. We'll confirm your exact quote after a quick review.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="plan">Interested in a Service Plan?</label>
+              <select id="plan" name="plan">
+                <option value="">One-time service</option>
+                <option value="quarterly">Quarterly – $100 off each clean</option>
+                <option value="tri-annual">Tri-Annual – $75 off each clean</option>
+                <option value="bi-annual">Bi-Annual – $50 off each clean</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="notes">Additional Notes</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Anything else we should know? (e.g. 2-story home, commercial property, specific areas of concern...)"></textarea>
+            </div>
+            <button type="submit" class="btn-primary submit-btn">Send My Quote Request</button>
+          </form>
+          <div id="formSuccess" class="form-success" style="display:none;">
+            <div class="success-icon">✓</div>
+            <h3>Thanks! We'll be in touch soon.</h3>
+            <p>Expect a response within a few hours. You can also call or text us directly at <a href="tel:7078286218">707-828-6218</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section id="cta-strip">
+    <div class="container">
+      <div class="cta-strip-inner">
+        <div>
+          <h2>Ready for Crystal Clear Windows?</h2>
+          <p>Call or text us today — we'll get you scheduled fast.</p>
+        </div>
+        <div class="cta-strip-btns">
+          <a href="tel:7078286218" class="btn-primary">707-828-6218</a>
+          <a href="#quote" class="btn-outline-white">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">High<span>Skies</span></div>
+          <p>Professional exterior cleaning services across the North Bay. Locally owned and operated.</p>
+          <a href="tel:7078286218" class="footer-phone">707-828-6218</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li>Window Cleaning</li>
+            <li>Pressure Washing</li>
+            <li>Soft Washing</li>
+            <li>Gutter Cleaning</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Areas</h4>
+          <ul>
+            <li>Sonoma County</li>
+            <li>Napa County</li>
+            <li>Marin County</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#plans">Service Plans</a></li>
+            <li><a href="#quote">Get a Quote</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 HighSkies. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
